@@ -115,7 +115,7 @@ type Attributes = {
    *
    * - `day`
    * - `week`
-   * - `week`
+   * - `month`
    * - `year`
    *
    * Will be `null` if the product is not a subscription.
@@ -134,7 +134,7 @@ type Attributes = {
    *
    * - `day`
    * - `week`
-   * - `week`
+   * - `month`
    * - `year`
    *
    * Will be `null` if there is no trial.
